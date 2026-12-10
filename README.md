@@ -1,4 +1,4 @@
-#抖音哔哩哔哩微博下载图片视频
+#抖音/哔哩哔哩/微博/X下载图片视频
 原作者https://github.com/like-ycy/douyin_download_userscript   !!!   https://github.com/gbandszxc/weibo-image-downloader
 我一些做/性能/内存/下载速度/读取速度/更改
 
