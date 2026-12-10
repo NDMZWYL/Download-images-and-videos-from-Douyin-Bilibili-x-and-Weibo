@@ -1,1 +1,8 @@
-# Download-images-and-videos-from-Douyin-Bilibili-x-and-Weibo
+#抖音哔哩哔哩微博下载图片视频
+原作者https://github.com/like-ycy/douyin_download_userscript和https://github.com/gbandszxc/weibo-image-downloader
+我一些做/性能/内存/下载速度/读取速度/更改
+这是什么?
+浏览器网页端下载器/脚本/悬浮球
+使用方法下载游览器扩展暴力猴/篡改猴，脚本(推荐暴力猴，暴力猴更轻量，而问题/适配度要求更多，体验感不错)
+点击暴力猴扩展，新建脚本，整段文件复制粘贴，保存，刷新使用网页(抖音/哔哩哔哩/微博/X/等等)，如更多不懂，AI一下
+解决抖音网页端没有下载悬浮球，单击暴力猴扩展里对应脚本的，“刷新按钮/下载”的按钮，即可刷新，重新出现悬浮球/黄色按钮，个人一直在使用，有问题请回复
